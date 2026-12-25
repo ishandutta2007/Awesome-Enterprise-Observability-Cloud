@@ -58,90 +58,90 @@ The global enterprise observability platform market is valued at **$3.1B–$3.5B
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Netdata (`netdata/netdata`)](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata (`netdata/netdata`)](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, zero-configuration open-source monitoring agent collecting thousands of per-second OS, container, eBPF, and database metrics with automated anomaly detection.
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Ubiquitous open-source operational analytics and visualization platform querying 150+ telemetry backends (Prometheus, Loki, Tempo, ClickHouse, Elasticsearch) in unified dashboards.
 
-- **[Prometheus (`prometheus/prometheus`)](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus (`prometheus/prometheus`)](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   Industry-standard CNCF graduated open-source systems monitoring and alerting toolkit featuring a multi-dimensional time-series data model, PromQL query language, and service discovery.
 
-- **[Sentry (`getsentry/sentry`)](https://github.com/getsentry/sentry)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
+- **[Sentry (`getsentry/sentry`)](https://github.com/getsentry/sentry)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
   Industry-standard open-source error monitoring, crash reporting, and performance tracing platform offering release health tracking, breadcrumbs, and source-map debugging.
 
-- **[SigNoz (`SigNoz/signoz`)](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz (`SigNoz/signoz`)](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   Leading open-source, OpenTelemetry-native APM and observability platform powered by ClickHouse—serving as a unified self-hosted alternative to Datadog and New Relic for traces, metrics, logs, and exceptions.
 
-- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki (`grafana/loki`)](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Horizontally scalable, multi-tenant open-source log aggregation system inspired by Prometheus—indexing only metadata labels while storing compressed log chunks in S3/GCS/MinIO.
 
-- **[Apache SkyWalking (`apache/skywalking`)](https://github.com/apache/skywalking)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
+- **[Apache SkyWalking (`apache/skywalking`)](https://github.com/apache/skywalking)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
   Comprehensive open-source APM and observability analysis platform engineered for microservices, cloud-native clusters, and service meshes with auto-instrumented agents and topology maps.
 
-- **[Jaeger (`jaegertracing/jaeger`)](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger (`jaegertracing/jaeger`)](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   CNCF graduated open-source distributed tracing backend enabling root-cause latency analysis, service dependency graphs, and OpenTelemetry-native trace ingestion.
 
-- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   Cloud-native, single-binary open-source observability platform written in Rust backed by Parquet and S3/local storage—delivering high-compression logs, metrics, traces, and RUM with SQL/PromQL support.
 
-- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance, end-to-end observability data pipeline written in Rust for collecting, transforming, scrubbing PII, and routing logs and metrics.
 
-- **[VictoriaMetrics (`VictoriaMetrics/VictoriaMetrics`)](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics (`VictoriaMetrics/VictoriaMetrics`)](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   Ultra-fast, cost-effective open-source monitoring solution and time-series database drop-in compatible with Prometheus/PromQL, offering high ingestion throughput and low RAM/storage footprint.
 
-- **[Thanos (`thanos-io/thanos`)](https://github.com/thanos-io/thanos)** [![GitHub stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers)  
+- **[Thanos (`thanos-io/thanos`)](https://github.com/thanos-io/thanos)** [![GitHub_Stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers)  
   CNCF incubating open-source highly available Prometheus setup with long-term S3/GCS object storage capabilities and global PromQL querying across clusters.
 
-- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Open-source AIOps and alert management platform that deduplicates, correlates, and enriches alerts across Datadog, Prometheus, Sentry, and PagerDuty with automated workflows.
 
-- **[Grafana Pyroscope (`grafana/pyroscope`)](https://github.com/grafana/pyroscope)** [![GitHub stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
+- **[Grafana Pyroscope (`grafana/pyroscope`)](https://github.com/grafana/pyroscope)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
   Open-source continuous profiling engine using eBPF and language agents to capture CPU, memory allocation, and lock contention flamegraphs in production with <1% overhead.
 
-- **[HyperDX (`hyperdxio/hyperdx`)](https://github.com/hyperdxio/hyperdx)** [![GitHub stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+- **[HyperDX (`hyperdxio/hyperdx`)](https://github.com/hyperdxio/hyperdx)** [![GitHub_Stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
   Developer-friendly open-source observability platform built on ClickHouse and OpenTelemetry correlating structured logs, traces, metrics, and browser session replays.
 
-- **[Highlight.io (`highlight/highlight`)](https://github.com/highlight/highlight)** [![GitHub stars](https://img.shields.io/github/stars/highlight/highlight?style=social&color=white)](https://github.com/highlight/highlight/stargazers)  
+- **[Highlight.io (`highlight/highlight`)](https://github.com/highlight/highlight)** [![GitHub_Stars](https://img.shields.io/github/stars/highlight/highlight?style=social&color=white)](https://github.com/highlight/highlight/stargazers)  
   Open-source full-stack monitoring platform combining session replay, error monitoring, logging, and OpenTelemetry distributed tracing.
 
-- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   Super-fast, lightweight log and metrics processor and forwarder written in C, widely deployed as a DaemonSet across Kubernetes clusters.
 
-- **[Coroot (`coroot/coroot`)](https://github.com/coroot/coroot)** [![GitHub stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
+- **[Coroot (`coroot/coroot`)](https://github.com/coroot/coroot)** [![GitHub_Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
   Modern open-source eBPF-powered APM and observability platform automatically discovering service maps, inspecting slow SQL/Redis queries, profiling CPU/memory, and pinpointing root causes.
 
-- **[Zabbix (`zabbix/zabbix`)](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+- **[Zabbix (`zabbix/zabbix`)](https://github.com/zabbix/zabbix)** [![GitHub_Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
   Enterprise-grade open-source infrastructure, network, SNMP, VM, and application monitoring suite supporting distributed proxies, auto-discovery, and custom remediation actions.
 
-- **[Pixie (`pixie-io/pixie`)](https://github.com/pixie-io/pixie)** [![GitHub stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
+- **[Pixie (`pixie-io/pixie`)](https://github.com/pixie-io/pixie)** [![GitHub_Stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
   CNCF open-source Kubernetes observability tool using eBPF to automatically capture telemetry data without manual instrumentation or code changes.
 
-- **[Grafana Tempo (`grafana/tempo`)](https://github.com/grafana/tempo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
+- **[Grafana Tempo (`grafana/tempo`)](https://github.com/grafana/tempo)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
   High-scale, easy-to-operate open-source distributed tracing backend requiring only object storage, with native TraceQL search and Grafana integration.
 
-- **[Grafana Mimir (`grafana/mimir`)](https://github.com/grafana/mimir)** [![GitHub stars](https://img.shields.io/github/stars/grafana/mimir?style=social&color=white)](https://github.com/grafana/mimir/stargazers)  
+- **[Grafana Mimir (`grafana/mimir`)](https://github.com/grafana/mimir)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/mimir?style=social&color=white)](https://github.com/grafana/mimir/stargazers)  
   Horizontally scalable, multi-tenant open-source time-series database providing long-term storage for Prometheus metrics.
 
-- **[OpenTelemetry Collector Contrib (`open-telemetry/opentelemetry-collector-contrib`)](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector Contrib (`open-telemetry/opentelemetry-collector-contrib`)](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   Flagship CNCF vendor-neutral observability framework and telemetry collector standardizing the generation, processing, and export of traces, metrics, and logs across all languages and platforms.
 
-- **[Parca (`parca-dev/parca`)](https://github.com/parca-dev/parca)** [![GitHub stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
+- **[Parca (`parca-dev/parca`)](https://github.com/parca-dev/parca)** [![GitHub_Stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
   Open-source eBPF-based continuous profiling tool for analyzing CPU and memory usage across infrastructure and applications with minimal overhead.
 
-- **[Cilium Hubble (`cilium/hubble`)](https://github.com/cilium/hubble)** [![GitHub stars](https://img.shields.io/github/stars/cilium/hubble?style=social&color=white)](https://github.com/cilium/hubble/stargazers)  
+- **[Cilium Hubble (`cilium/hubble`)](https://github.com/cilium/hubble)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/hubble?style=social&color=white)](https://github.com/cilium/hubble/stargazers)  
   Distributed network, service, and security observability platform for Kubernetes built on top of Cilium and eBPF.
 
-- **[Uptrace (`uptrace/uptrace`)](https://github.com/uptrace/uptrace)** [![GitHub stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
+- **[Uptrace (`uptrace/uptrace`)](https://github.com/uptrace/uptrace)** [![GitHub_Stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
   Lightweight, fast open-source OpenTelemetry APM tool written in Go and backed by ClickHouse providing distributed tracing, metrics, logs, and SQL-like query filtering.
 
-- **[OpenTelemetry Demo (`open-telemetry/opentelemetry-demo`)](https://github.com/open-telemetry/opentelemetry-demo)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-demo?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-demo/stargazers)  
+- **[OpenTelemetry Demo (`open-telemetry/opentelemetry-demo`)](https://github.com/open-telemetry/opentelemetry-demo)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-demo?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-demo/stargazers)  
   Official OpenTelemetry Astronomy Shop microservice demo showcasing real-world distributed tracing, metrics, and logging across polyglot services.
 
-- **[Grafana Beyla (`grafana/beyla`)](https://github.com/grafana/beyla)** [![GitHub stars](https://img.shields.io/github/stars/grafana/beyla?style=social&color=white)](https://github.com/grafana/beyla/stargazers)  
+- **[Grafana Beyla (`grafana/beyla`)](https://github.com/grafana/beyla)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/beyla?style=social&color=white)](https://github.com/grafana/beyla/stargazers)  
   Zero-code open-source eBPF auto-instrumentation agent capturing HTTP/HTTPS/gRPC RED metrics and distributed trace spans directly from Linux kernels without modifying application source code.
 
 ---
@@ -171,4 +171,4 @@ Thank you for exploring **Awesome Enterprise Observability Cloud**! If you found
 
 ## ⚠️ Disclaimer
 
-Pricing, valuations, and star counts are accurate as of December 2026 and are subject to change. Always verify current pricing and licensing directly with the respective vendors.
+Pricing, valuations, and Stars_Counts are accurate as of December 2026 and are subject to change. Always verify current pricing and licensing directly with the respective vendors.
