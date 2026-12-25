@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Enterprise Cloud Platform](https://dynatrace.com)**  
-
-  AI-powered full-stack observability and application security platform featuring OneAgent zero-config instrumentation, Grail unified data lakehouse, and Davis causal AI root-cause analysis.
-
-
-
-- **[Datadog](https://datadoghq.com)**  
-
-  Cloud-scale monitoring and security platform uniting infrastructure metrics, APM distributed tracing, log management, Real User Monitoring (RUM), synthetics, and Cloud SIEM across 800+ integrations.
-
-
-
-- **[New Relic](https://newrelic.com)**  
-
-  All-in-one intelligent observability platform backed by NRDB telemetry database offering APM, infrastructure monitoring, browser/mobile RUM, errors inbox, and AI-assisted query exploration.
-
-
-
-- **[Splunk Observability Cloud (Cisco)](https://splunk.com)**  
-
-  Enterprise real-time observability suite combining Splunk Infrastructure Monitoring, no-sample APM, Real User Monitoring, Log Observer, and Splunk Enterprise SIEM.
-
-
-
-- **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)**  
-
-  OpenTelemetry-native observability and incident response platform connecting high-cardinality traces and metrics directly to ServiceNow ITOM/ITSM service maps and automated remediation.
-
-
-
-- **[Grafana Cloud](https://grafana.com)**  
-
-  Composable managed observability stack uniting Grafana dashboards, Prometheus/Mimir metrics, Loki logs, Tempo traces, Pyroscope continuous profiling, and k6 synthetic/load testing.
-
-
-
-- **[Elastic Cloud (Elastic Observability)](https://elastic.co)**  
-
-  Unified search-powered observability platform built on Elasticsearch combining APM, log analytics, infrastructure metrics, Universal Profiling, and AI Assistant root-cause diagnostics.
-
-
-
-- **[IBM Instana](https://ibm.com)**  
-
-  Automated Enterprise Observability and APM platform delivering 1-second granularity metrics, end-to-end distributed tracing without manual instrumentation, and dependency mapping.
-
-
-
-- **[Cisco AppDynamics](https://appdynamics.com)**  
-
-  Full-stack Application Performance Monitoring and business observability platform correlating code-level diagnostics, database performance, and network telemetry with business transaction KPIs.
-
-
-
-- **[BMC Helix Operations Management](https://bmc.com)**  
-
-  AIOps-driven hybrid cloud monitoring and service assurance platform featuring predictive event correlation, dynamic service modeling, and automated incident resolution.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Dynatrace Enterprise Cloud Platform](https://dynatrace.com)** | AI-powered full-stack observability and application security platform featuring OneAgent zero-config instrumentation, Grail unified data lakehouse, and Davis causal AI root-cause analysis. | $0.01/hr per host (Foundation & Discovery; ~$7/mo) or $0.04/hr per host (Infrastructure; ~$29/mo); Full-Stack from $0.01/GiB-hr (~$58/mo for 8 GiB host) | 15-day full-featured free trial (no credit card required); public interactive Playground environment |
+| **[Datadog](https://datadoghq.com)** | Cloud-scale monitoring and security platform uniting infrastructure metrics, APM distributed tracing, log management, Real User Monitoring (RUM), synthetics, and Cloud SIEM across 800+ integrations. | $15/host/mo (Infrastructure Pro, billed annually) or $18/host/mo on-demand; APM from $31/host/mo (requires Infra, $46/host/mo combined) | Free forever for up to 5 hosts with 1-day metric retention, basic dashboards, and 1 alert (no production APM) |
+| **[New Relic](https://newrelic.com)** | All-in-one intelligent observability platform backed by NRDB telemetry database offering APM, infrastructure monitoring, browser/mobile RUM, errors inbox, and AI-assisted query exploration. | $0.40/GB data ingest over 100 GB; Core users ~$49/user/mo, Full Platform users ~$99/user/mo (Standard) or ~$349/user/yr (Pro) | Free forever: 100 GB/month data ingest, 1 Full Platform user, and unlimited Basic users (no credit card required) |
+| **[Splunk Observability Cloud (Cisco)](https://splunk.com)** | Enterprise real-time observability suite combining Splunk Infrastructure Monitoring, no-sample APM, Real User Monitoring, Log Observer, and Splunk Enterprise SIEM. | $15/host/mo (Infrastructure Monitoring, billed annually); App & Infra from $60/host/mo; End-to-End Tracing from $75/host/mo | Free forever Edition for up to 15 hosts with full platform feature access (no credit card required); 14-day trial for broader Splunk Cloud |
+| **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)** | OpenTelemetry-native observability and incident response platform connecting high-cardinality traces and metrics directly to ServiceNow ITOM/ITSM service maps and automated remediation. | Starts around $85/active service/mo (historical team tier; enterprise tiers quoted via Subscription Units & Active Time Series) | Free Community tier with basic telemetry & limited capacity; trial access for logs up to 1 GB/day with short-term retention |
+| **[Grafana Cloud](https://grafana.com)** | Composable managed observability stack uniting Grafana dashboards, Prometheus/Mimir metrics, Loki logs, Tempo traces, Pyroscope continuous profiling, and k6 synthetic/load testing. | $19/mo platform fee (Pro) + usage over allowances ($6.50 per 1,000 active series, $0.05–$0.40/GB logs/traces, $8/mo per extra user) | Free forever: 10,000 active metric series, 50 GB logs, 50 GB traces, 3 active users, and 14-day retention |
+| **[Elastic Cloud (Elastic Observability)](https://elastic.co)** | Unified search-powered observability platform built on Elasticsearch combining APM, log analytics, infrastructure metrics, Universal Profiling, and AI Assistant root-cause diagnostics. | $99/mo (Hosted Standard reference configuration); Serverless from ~$0.09/GB ingested for logs/traces | 14-day full-featured free trial across hosted and serverless options |
+| **[IBM Instana](https://ibm.com)** | Automated Enterprise Observability and APM platform delivering 1-second granularity metrics, end-to-end distributed tracing without manual instrumentation, and dependency mapping. | $23.10/MVS/mo (SaaS, Managed Virtual Server) or $0.04/MVS-hr pay-per-use; Self-Hosted from $385.20/MVS/yr | 14-day full-featured free trial (self-hosted or SaaS) plus 2-minute interactive demo sandbox |
+| **[Cisco AppDynamics](https://appdynamics.com)** | Full-stack Application Performance Monitoring and business observability platform correlating code-level diagnostics, database performance, and network telemetry with business transaction KPIs. | $6/vCPU/mo (Infrastructure), $33/vCPU/mo (Premium APM), $50/vCPU/mo (Enterprise), billed annually | 14- to 30-day free trial of Pro/Enterprise capabilities; transitions to AppDynamics Lite free-forever tier with 24-hour retention |
+| **[BMC Helix Operations Management](https://bmc.com)** | AIOps-driven hybrid cloud monitoring and service assurance platform featuring predictive event correlation, dynamic service modeling, and automated incident resolution. | Estimated $150–$300+/user or node/mo (enterprise contracts typically start at $250,000+/yr) | 30-day Proof of Concept (PoC) free trial available upon sales qualification (no self-service free tier) |
 
 
 
